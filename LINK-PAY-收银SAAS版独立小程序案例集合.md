@@ -8,6 +8,6 @@
 
 扫一扫识别太阳码，即刻体验小程序案例集合！
 
-[点击这里直达案例页面哦](https://ai.jiangzi.xin/business/#/pages/saas/saas)
+<a href="https://ai.jiangzi.xin/business/#/pages/saas/saas" target="_blank">点击这里直达案例页面哦</a>
 
 </div>
