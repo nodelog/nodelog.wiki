@@ -9,5 +9,5 @@
 扫一扫识别太阳码，即刻体验小程序案例集合！
 
 <a href="https://ai.jiangzi.xin/business/#/pages/saas/saas" target="_blank" rel="noopener noreferrer">点击这里直达案例页面哦</a>
-
+[点击这里直达案例页面哦](https://ai.jiangzi.xin/business/#/pages/saas/saas){:target="_blank"}
 </div>
